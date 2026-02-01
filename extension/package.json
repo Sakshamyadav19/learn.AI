@@ -1,0 +1,14 @@
+{
+  "name": "rex-extension",
+  "version": "1.0.0",
+  "description": "Rex Chrome Extension",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/chrome": "^0.0.260",
+    "esbuild": "^0.20.0"
+  }
+}

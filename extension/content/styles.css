@@ -1,0 +1,83 @@
+/* Rex Save Button */
+.rex-save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  margin-left: 8px;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #536471;
+  transition: all 0.2s ease;
+}
+
+.rex-save-btn:hover {
+  background: rgba(29, 155, 240, 0.1);
+  color: #1d9bf0;
+}
+
+.rex-save-btn.rex-saved {
+  color: #1d9bf0;
+}
+
+.rex-save-btn.rex-saved svg {
+  fill: #1d9bf0;
+}
+
+.rex-save-btn.rex-loading {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.rex-save-btn:disabled {
+  cursor: not-allowed;
+}
+
+/* LinkedIn specific styling */
+.rex-linkedin-btn {
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.rex-linkedin-btn span {
+  margin-left: 4px;
+}
+
+/* Notification */
+.rex-notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 10000;
+  animation: rex-slide-in 0.3s ease;
+}
+
+.rex-notification-success {
+  background: #22c55e;
+  color: white;
+}
+
+.rex-notification-error {
+  background: #ef4444;
+  color: white;
+}
+
+@keyframes rex-slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

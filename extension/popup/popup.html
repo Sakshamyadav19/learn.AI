@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rex</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Rex</h1>
+    </header>
+
+    <!-- Login Form -->
+    <div id="login-view" class="view">
+      <p class="subtitle">Sign in to save content</p>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required>
+        </div>
+        <p id="error-message" class="error hidden"></p>
+        <button type="submit" id="login-btn">Sign In</button>
+      </form>
+      <p class="register-link">
+        Don't have an account?
+        <a href="http://localhost:8080/auth" target="_blank">Sign up</a>
+      </p>
+    </div>
+
+    <!-- Logged In View -->
+    <div id="logged-in-view" class="view hidden">
+      <p class="welcome">Logged in as <span id="user-email"></span></p>
+      <p class="instructions">
+        Browse Twitter or LinkedIn and click the bookmark icon to save posts.
+      </p>
+      <a href="http://localhost:8080/Home" target="_blank" class="dashboard-link">
+        Open Dashboard
+      </a>
+      <button id="logout-btn" class="logout-btn">Sign Out</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

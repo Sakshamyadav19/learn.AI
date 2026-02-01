@@ -1,0 +1,22 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-dotenv>=1.0.0
+httpx>=0.25.0
+pydantic>=2.0.0
+openai
+requests
+elevenlabs
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt<5.0
+python-multipart
+# MongoDB + embeddings
+pymongo
+certifi
+voyageai
+# MCP client (for Notion/Drive integration)
+mcp
+# Document parsing
+reductoai
+# RAG text splitting
+langchain-text-splitters

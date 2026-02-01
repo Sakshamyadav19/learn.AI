@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  width: 320px;
+  background: #fff;
+}
+
+.container {
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 24px;
+  color: #1d9bf0;
+}
+
+.subtitle {
+  text-align: center;
+  color: #536471;
+  margin-bottom: 20px;
+}
+
+.view {
+  display: block;
+}
+
+.view.hidden {
+  display: none;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #0f1419;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cfd9de;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #1d9bf0;
+}
+
+button[type="submit"],
+.dashboard-link {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #1d9bf0;
+  color: white;
+  border: none;
+  border-radius: 9999px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover,
+.dashboard-link:hover {
+  background: #1a8cd8;
+}
+
+button[type="submit"]:disabled {
+  background: #8ecdf8;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #f4212e;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.error.hidden {
+  display: none;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #536471;
+}
+
+.register-link a {
+  color: #1d9bf0;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+.welcome {
+  text-align: center;
+  font-size: 14px;
+  color: #536471;
+  margin-bottom: 8px;
+}
+
+.welcome span {
+  font-weight: 600;
+  color: #0f1419;
+}
+
+.instructions {
+  text-align: center;
+  font-size: 14px;
+  color: #536471;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.dashboard-link {
+  margin-bottom: 12px;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  color: #536471;
+  border: 1px solid #cfd9de;
+  border-radius: 9999px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: #f7f9f9;
+  border-color: #536471;
+}

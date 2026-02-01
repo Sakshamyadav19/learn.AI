@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Rex - Save to Learn",
+  "version": "1.0.0",
+  "description": "Save Twitter and LinkedIn posts to convert into educational videos",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://twitter.com/*",
+    "https://x.com/*",
+    "https://www.linkedin.com/*",
+    "http://localhost:8000/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "background": {
+    "service_worker": "dist/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*"],
+      "js": ["dist/content/twitter.js"],
+      "css": ["content/styles.css"]
+    },
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["dist/content/linkedin.js"],
+      "css": ["content/styles.css"]
+    }
+  ]
+}
