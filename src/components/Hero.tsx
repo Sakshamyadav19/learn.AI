@@ -53,7 +53,7 @@ const Hero = ({ onGetStarted }: HeroProps) => {
             >
               Learn Anything
               <br />
-              in <span className="text-[#FE5C02]">30 Seconds</span>
+              in <span className="text-[#FE5C02]">60 Seconds</span>
             </motion.h1>
 
             <motion.p
@@ -103,7 +103,7 @@ const Hero = ({ onGetStarted }: HeroProps) => {
                 animate={floatAnimationSlow}
                 className="inline-flex items-center px-4 py-2 rounded-full bg-white border border-[#E7E5E4] shadow-sm text-sm"
               >
-                <span className="font-semibold text-[#1C1917]">30s</span>
+                <span className="font-semibold text-[#1C1917]">60s</span>
                 <span className="ml-1.5 text-[#78716C]">Lessons</span>
               </motion.div>
               <motion.div
