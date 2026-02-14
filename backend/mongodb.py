@@ -63,9 +63,8 @@ class MongoDBClient:
         db_name = os.getenv("MONGODB_DB", "learnai")
 
         try:
+            # Use system CA store (avoids TLSV1_ALERT_INTERNAL_ERROR with Atlas from AWS/App Runner)
             client_kwargs = {"tls": True, "retryWrites": True}
-            if certifi:
-                client_kwargs["tlsCAFile"] = certifi.where()
 
             logger.info("Connecting to MongoDB...")
             self._client = MongoClient(uri, **client_kwargs)
